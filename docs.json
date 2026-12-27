@@ -192,6 +192,10 @@
       {
         "label": "Техподдержка",
         "href": "https://discord.gg/Ps2vPYrs5C"
+      },
+      {
+        "href": "https://blog.hyprr.space",
+        "label": "Обновления"
       }
     ],
     "primary": {
@@ -199,18 +203,6 @@
       "label": "hyprr//cloud",
       "href": "https://hyprr.space"
     }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
   },
   "footer": {
     "socials": {
@@ -228,7 +220,8 @@
     "default": "dark"
   },
   "styling": {
-    "latex": false
+    "latex": false,
+    "eyebrows": "section"
   },
   "background": {
     "decoration": "grid"

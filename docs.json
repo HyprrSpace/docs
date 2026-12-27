@@ -27,12 +27,14 @@
         "language": "ru",
         "default": true,
         "hidden": true,
-        "tabs": [
+        "products": [
           {
-            "tab": "Документация",
+            "product": "Игровой хостинг",
+            "icon": "gamepad-modern",
+            "description": "",
             "groups": [
               {
-                "group": "Начало Работы с HYPRR",
+                "group": "Начало работы",
                 "icon": "star-christmas",
                 "pages": [
                   "index",
